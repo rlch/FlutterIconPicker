@@ -12,12 +12,10 @@ environment:
 dependencies:
   args: ^2.5.0
   collection: ^1.19.0
-  cupertino_icons: ^1.0.8
   dcli: ">=6.1.0 <8.0.0"
   equatable: ^2.0.5
   flutter:
     sdk: flutter
-  font_awesome_flutter: ^10.7.0
   path: ^1.9.0
   provider: ^6.1.2
   scrollview_observer: ^1.24.0
@@ -27,20 +25,3 @@ dev_dependencies:
 
 flutter:
   uses-material-design: true
-  fonts:
-    - family: LineAwesomeIcons
-      fonts:
-        - asset: fonts/LineAwesome.ttf
-          style: normal
-    - family: FontAwesomeBrands
-      fonts:
-        - asset: fonts/fa-brands-400.ttf
-          style: normal
-    - family: FontAwesomeSolid
-      fonts:
-        - asset: fonts/fa-solid-900.ttf
-          style: normal
-    - family: FontAwesomeRegular
-      fonts:
-        - asset: fonts/fa-regular-400.ttf
-          style: normal
